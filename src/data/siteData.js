@@ -11,6 +11,11 @@ export const business = {
   instagramHandle: "abstractknowledge_bhawnaarora",
   instagram: "https://www.instagram.com/abstractknowledge_bhawnaarora/",
   youtube: "https://www.youtube.com/@bhawna0403",
+  googleRating: "5.0",
+  googleReviewSummary: "5.0 Google reviews from students and parents",
+  demoSeatFee: "₹5",
+  demoSeatNote: "₹5 is only for demo seat confirmation. It is not the course fee.",
+  paymentNote: "Online fees payment is accepted after counselling and confirmation.",
   mapQuery:
     "Ground Floor, Geeta Colony, 2/95, Block 2, Geeta Colony, New Delhi, Delhi, 110031",
 };
@@ -34,10 +39,10 @@ export const trustHighlights = [
 ];
 
 export const homeStats = [
-  { value: "1st-12th", label: "School coaching" },
-  { value: "BCA/BBA", label: "Graduation support" },
-  { value: "Weekly", label: "Evaluation rhythm" },
-  { value: "1:1", label: "Doubt attention" },
+  { value: "1st-10th", label: "All subjects" },
+  { value: "PCM/PCMB", label: "Science stream" },
+  { value: "Commerce", label: "11th-12th" },
+  { value: "CUET", label: "Entrance support" },
 ];
 
 export const whyTrust = [
@@ -61,116 +66,152 @@ export const whyTrust = [
 
 export const learningJourney = [
   {
-    title: "Foundation Classes",
+    title: "Foundation clarity",
     label: "Class 1st to 10th",
-    text: "School syllabus support, homework help, basics strengthening and regular tests.",
-    courseId: "foundation",
+    text: "School syllabus, homework support, basics strengthening and weekly tests.",
+    courseId: "classes-1-10",
   },
   {
-    title: "Senior Secondary",
-    label: "Class 11th & 12th",
-    text: "PCM, PCMB and Commerce preparation with board-focused practice and doubt sessions.",
-    courseId: "senior-secondary",
+    title: "Science streams",
+    label: "11th-12th PCM / PCMB",
+    text: "Physics, Chemistry, Maths and Biology support with board-focused practice.",
+    courseId: "pcm-11-12",
   },
   {
-    title: "Graduation",
+    title: "Commerce and entrance goals",
+    label: "Commerce + CUET",
+    text: "Accountancy, Business Studies, Economics, CUET practice and exam strategy.",
+    courseId: "commerce-11-12",
+  },
+  {
+    title: "Graduation support",
     label: "BCA, BBA, B.Com",
-    text: "Exam-oriented support for management, commerce, accounts and computer fundamentals.",
+    text: "College-level support with notes, exam writing practice and revision planning.",
     courseId: "graduation",
   },
   {
-    title: "Home Tuition",
-    label: "Personal learning",
-    text: "One-to-one support for school and selected senior classes, subject to availability.",
-    courseId: "home-tuition",
-  },
-  {
-    title: "Results",
+    title: "Measured progress",
     label: "Tests + revision",
-    text: "Regular evaluation, PYQs and revision batches help students stay exam ready.",
-    courseId: "revision",
+    text: "Weekly evaluation, PYQs, doubt clearing and parent-visible progress tracking.",
+    courseId: "cuet",
   },
 ];
 
 export const courses = [
   {
-    id: "foundation",
-    title: "Class 1st to 10th - All Subjects",
-    shortTitle: "Foundation Classes",
-    eyebrow: "Foundation learning",
+    id: "classes-1-10",
+    title: "1st-10th Classes",
+    shortTitle: "1st-10th",
+    eyebrow: "School foundation",
     description:
-      "School syllabus support with concept clarity, homework help, doubt solving and regular tests.",
-    subjects: ["All school subjects", "Maths", "Science", "English", "Social Science"],
-    bestFor: "CBSE school students from Class 1st to 10th who need steady academic support.",
+      "All-subject school coaching for Class 1st to 10th with basics strengthening, homework support and regular tests.",
+    subjects: ["All Subjects", "Maths", "Science", "English", "Social Science"],
+    bestFor: "Students from Class 1st to 10th who need steady school support, stronger basics and patient doubt solving.",
     benefits: [
-      "Foundation learning",
-      "School syllabus support",
+      "All-subject school syllabus support",
+      "Homework and classwork guidance",
       "Concept clarity",
-      "Homework support",
-      "Regular tests",
       "Personal attention",
-      "Doubt solving",
+      "Weekly tests and revision",
+      "Confidence building for weak topics",
     ],
     approach:
-      "Students learn in a structured rhythm: school topic explanation, guided practice, homework support, doubt solving and weekly test review.",
-    notes: "Regular tests and personal attention are included. Notes are provided where useful for revision.",
+      "Every topic is taught in a simple sequence: explain the concept, practice school-style questions, clear doubts, revise and test weekly.",
+    notes: "Best for parents looking for reliable Class 1st to 10th coaching in Geeta Colony with regular feedback.",
   },
   {
-    id: "senior-secondary",
-    title: "Class 11th & 12th",
-    shortTitle: "Senior Secondary",
-    eyebrow: "Boards + concepts",
+    id: "pcm-11-12",
+    title: "11th-12th PCM Coaching",
+    shortTitle: "11th-12th PCM",
+    eyebrow: "Science stream",
     description:
-      "Selectable PCM, PCMB and Commerce support for board-focused preparation and regular evaluation.",
-    subjects: ["PCM", "PCMB", "Commerce"],
-    bestFor: "Class 11th and 12th students who need board preparation with consistent doubt support.",
-    benefits: ["Board preparation", "Concept clarity", "Chapter-wise tests", "PYQs and notes"],
-    approach:
-      "Classes combine topic explanation, numerical or case-based practice, board-style questions and weekly performance checks.",
-    notes: "Choose PCM, PCMB or Commerce inside the popup for detailed subjects and method.",
-    options: [
-      {
-        label: "PCM",
-        intro: "Physics, Chemistry and Mathematics with board-focused preparation.",
-        subjects: ["Physics", "Chemistry", "Mathematics"],
-        bestFor: "Students preparing for school exams and board-level PCM performance.",
-        benefits: ["Board-focused preparation", "Concept clarity", "Numericals practice", "PYQs and notes", "Weekly evaluation"],
-        approach:
-          "Concept explanation is paired with numerical practice, formula recall, PYQs and weekly evaluation.",
-      },
-      {
-        label: "PCMB",
-        intro: "Physics, Chemistry, Mathematics and Biology with regular revision support.",
-        subjects: ["Physics", "Chemistry", "Mathematics", "Biology"],
-        bestFor: "Students who need balanced support across Maths, Science and Biology-heavy revision.",
-        benefits: ["Regular revision", "Notes and test support", "Doubt sessions", "Topic-wise practice"],
-        approach:
-          "A planned schedule keeps all four subjects moving with notes, tests, revision and doubt clearing.",
-      },
-      {
-        label: "Commerce",
-        intro: "Accountancy, Business Studies, Economics and Mathematics where applicable.",
-        subjects: ["Accountancy", "Business Studies", "Economics", "Mathematics where applicable"],
-        bestFor: "Commerce students who need board preparation and practical concept clarity.",
-        benefits: ["Board preparation", "Chapter-wise tests", "Practical examples", "Regular performance tracking"],
-        approach:
-          "Business and accounts concepts are explained through practical examples, written practice and chapter-wise tests.",
-      },
+      "Physics, Chemistry and Mathematics coaching for Class 11th and 12th with board-focused practice and doubt support.",
+    subjects: ["Physics", "Chemistry", "Mathematics", "PYQs", "Weekly Tests"],
+    bestFor: "Class 11th and 12th PCM students who need concept clarity, numerical practice and board exam preparation.",
+    benefits: [
+      "Physics, Chemistry and Maths clarity",
+      "Numerical practice and formula recall",
+      "Board-style question practice",
+      "Notes and PYQs",
+      "Weekly evaluation",
     ],
+    approach:
+      "Classes combine concept explanation, worked examples, numerical drills, board-pattern questions and compact test feedback.",
+    notes: "WhatsApp enquiry opens with 11th-12th PCM selected so counselling starts with the right stream.",
+  },
+  {
+    id: "pcmb-11-12",
+    title: "11th-12th PCMB Coaching",
+    shortTitle: "11th-12th PCMB",
+    eyebrow: "Science + Biology",
+    description:
+      "Balanced Physics, Chemistry, Mathematics and Biology coaching for Class 11th and 12th students.",
+    subjects: ["Physics", "Chemistry", "Mathematics", "Biology", "Revision Plan"],
+    bestFor: "PCMB students who need a planned rhythm across four subjects without losing personal attention.",
+    benefits: [
+      "Balanced support across PCM and Biology",
+      "Topic-wise revision",
+      "Notes and test support",
+      "Doubt sessions",
+      "Board-focused preparation",
+    ],
+    approach:
+      "A weekly plan keeps Maths, Science and Biology moving together with topic explanation, practice and revision checks.",
+    notes: "Useful for students who need both Maths confidence and Biology revision discipline.",
+  },
+  {
+    id: "commerce-11-12",
+    title: "11th-12th Commerce Coaching",
+    shortTitle: "Commerce",
+    eyebrow: "Commerce stream",
+    description:
+      "Accountancy, Business Studies, Economics and Maths support for Class 11th and 12th Commerce students.",
+    subjects: ["Accountancy", "Business Studies", "Economics", "Mathematics", "Answer Writing"],
+    bestFor: "Commerce students who need practical examples, accounts practice and board-focused written preparation.",
+    benefits: [
+      "Accountancy practice",
+      "Business Studies and Economics clarity",
+      "Chapter-wise tests",
+      "Case-based question practice",
+      "Board answer-writing support",
+    ],
+    approach:
+      "Commerce concepts are explained through examples, then strengthened with written practice, case questions and regular tests.",
+    notes: "Designed for Class 11th and 12th Commerce students in Geeta Colony who need steady board preparation.",
+  },
+  {
+    id: "cuet",
+    title: "CUET Coaching",
+    shortTitle: "CUET",
+    eyebrow: "Entrance support",
+    description:
+      "CUET preparation support with subject revision, aptitude practice, exam strategy and timed tests.",
+    subjects: ["Domain Subjects", "General Test", "English", "Aptitude", "Mock Tests"],
+    bestFor: "Students preparing for CUET who want structured revision and test practice after school concepts are clear.",
+    benefits: [
+      "CUET-focused revision",
+      "Timed mock practice",
+      "Important question planning",
+      "English and aptitude support",
+      "Exam strategy and feedback",
+    ],
+    approach:
+      "Preparation is built around topic revision, timed practice, error review, important questions and exam-day strategy.",
+    notes: "Students can ask for CUET support along with Class 12th board preparation during counselling.",
   },
   {
     id: "graduation",
     title: "Graduation Courses",
-    shortTitle: "Graduation Support",
+    shortTitle: "Graduation",
     eyebrow: "College support",
     description:
-      "BCA, BBA, B.Com, B.Com Pass and B.Com Hons support with notes and exam-focused preparation.",
+      "Graduation support for BCA, BBA, B.Com, B.Com Pass and B.Com Hons with notes and exam-focused preparation.",
     subjects: ["BCA", "BBA", "B.Com", "B.Com Pass", "B.Com Hons"],
-    bestFor: "Graduation students who need subject clarity, notes and exam-oriented preparation.",
-    benefits: ["Semester preparation", "Notes support", "Exam writing practice", "Concept clarity"],
+    bestFor: "Graduation students who need subject clarity, notes, exam writing practice and semester preparation.",
+    benefits: ["Semester preparation", "Notes support", "Exam writing practice", "Concept clarity", "Revision planning"],
     approach:
-      "Students work through syllabus topics with simple explanations, exam-style questions and targeted notes.",
-    notes: "Choose a graduation option inside the popup to see subject focus.",
+      "College topics are simplified first, then practiced through examples, exam-style questions and targeted revision notes.",
+    notes: "Choose a graduation option below so WhatsApp enquiry includes the selected course.",
     options: [
       {
         label: "BCA",
@@ -218,55 +259,6 @@ export const courses = [
           "Detailed concept work is paired with notes, problem practice and revision planning.",
       },
     ],
-  },
-  {
-    id: "home-tuition",
-    title: "Home Tuition",
-    shortTitle: "Home Tuition",
-    eyebrow: "One-to-one support",
-    description:
-      "Personal home-based learning for school and selected senior classes, subject to availability.",
-    subjects: ["School subjects", "Selected senior subjects", "Doubt support"],
-    bestFor: "Students who need flexible, one-to-one attention at home.",
-    benefits: ["Personal home-based learning", "Flexible support", "One-to-one attention", "Contact for availability"],
-    approach:
-      "The teacher supports the student at a more personal pace, with topic explanation, practice and regular checks.",
-    notes: "Availability depends on class, subject and location. Contact the institute for confirmation.",
-  },
-  {
-    id: "weak-student-support",
-    title: "Special Classes for Weak Students",
-    shortTitle: "Weak Student Support",
-    eyebrow: "Confidence rebuilding",
-    description:
-      "Extra attention, basics strengthening, slow-paced explanations and regular performance checks.",
-    subjects: ["Basics strengthening", "Doubt clearing", "Practice support"],
-    bestFor: "Students who feel underconfident, have backlog topics or need patient repeated explanation.",
-    benefits: [
-      "Extra attention",
-      "Basics strengthening",
-      "Slow-paced explanation",
-      "Doubt clearing",
-      "Confidence building",
-      "Regular performance check",
-    ],
-    approach:
-      "The pace is adjusted to the student. Basics are rebuilt step by step before moving into school or exam-level questions.",
-    notes: "Weak students ke liye special doubt support is a core part of the institute method.",
-  },
-  {
-    id: "revision",
-    title: "Doubt Sessions and Revision Batches",
-    shortTitle: "Doubt & Revision Batches",
-    eyebrow: "Exam-time support",
-    description:
-      "Revision batches for PYQ practice, important questions, topic-wise doubts and weekly tests.",
-    subjects: ["PYQ practice", "Important questions", "Topic-wise doubts", "Weekly tests"],
-    bestFor: "Students preparing for school tests, boards, semester exams or final revision.",
-    benefits: ["Exam-time revision", "PYQ practice", "Important questions", "Weekly tests", "Topic-wise doubt clearing"],
-    approach:
-      "Revision is organized around high-value questions, repeated mistakes, PYQs and compact test feedback.",
-    notes: "Useful before unit tests, pre-boards, final exams and graduation semester exams.",
   },
 ];
 

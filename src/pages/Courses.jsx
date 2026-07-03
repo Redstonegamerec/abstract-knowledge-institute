@@ -1,13 +1,15 @@
 import { ArrowDownRight, CheckCircle2, Compass, Layers, MessageSquareText } from "lucide-react";
+import CourseContentSection from "../components/CourseContentSection";
 import CourseExplorer from "../components/CourseExplorer";
 import CTAButton from "../components/CTAButton";
 import CTASection from "../components/CTASection";
+import DemoSeatSection from "../components/DemoSeatSection";
 import { useEnquiry } from "../components/EnquiryContext";
 import PageHero from "../components/PageHero";
 import Reveal from "../components/Reveal";
 import SectionHeader from "../components/SectionHeader";
 import SEO from "../components/SEO";
-import { business } from "../data/siteData";
+import { business, courses } from "../data/siteData";
 
 const pathCards = [
   {
@@ -29,25 +31,48 @@ const pathCards = [
 
 export default function Courses() {
   const { openEnquiry } = useEnquiry();
+  const coursesJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: "Abstract Knowledge Institute Courses",
+    itemListElement: courses.map((course, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      item: {
+        "@type": "Course",
+        name: course.title,
+        description: course.description,
+        provider: {
+          "@type": "EducationalOrganization",
+          name: business.name,
+          address: business.address,
+          telephone: business.tel,
+        },
+      },
+    })),
+  };
 
   return (
     <>
       <SEO
-        title="Courses | Classes 1st to 12th, PCM, PCMB, Commerce, BCA, BBA, B.Com"
-        description="Interactive course explorer for Abstract Knowledge Institute: foundation classes, 11th and 12th PCM/PCMB/Commerce, graduation, home tuition, weak student support and revision batches."
+        title="Courses | 1st-10th, 11th-12th PCM/PCMB/Commerce, CUET, Graduation"
+        description="Explore courses at Abstract Knowledge Institute in Geeta Colony: 1st-10th, 11th-12th PCM, PCMB, Commerce, CUET and graduation courses with WhatsApp enquiry."
         keywords={[
-          "classes 1st to 12th coaching",
-          "Maths tuition in Geeta Colony",
-          "PCM PCMB Commerce coaching",
+          "1st to 10th coaching Geeta Colony",
+          "11th 12th PCM coaching",
+          "PCMB coaching Geeta Colony",
+          "Commerce coaching Geeta Colony",
+          "CUET coaching Geeta Colony",
           "BCA BBA B.Com tuition",
-          "home tuition in Geeta Colony",
         ]}
+        image="/images/student-celebration-2.jpeg"
+        jsonLd={coursesJsonLd}
       />
 
       <PageHero
         eyebrow="Courses"
-        title="Choose your learning path with confidence."
-        text="Tap into each course to see subjects, who it is best for, teaching approach, tests, notes and PYQ support."
+        title="Choose the right course before you join."
+        text="Explore 1st-10th, 11th-12th PCM, PCMB, Commerce, CUET and graduation support with subjects, method and WhatsApp enquiry in every popup."
         image="/images/student-celebration-2.jpeg"
         alt="Abstract Knowledge Institute students after result celebration"
       />
@@ -87,10 +112,14 @@ export default function Courses() {
           <CourseExplorer
             featured
             title="Open any course card for complete details."
-            text="11th/12th includes PCM, PCMB and Commerce tabs. Graduation includes BCA, BBA, B.Com, B.Com Pass and B.Com Hons."
+            text="Each card opens a clear course popup with subjects covered, best-fit guidance, teaching approach, benefits and a pre-filled WhatsApp enquiry."
           />
         </div>
       </section>
+
+      <CourseContentSection />
+
+      <DemoSeatSection />
 
       <section className="section-pad">
         <div className="site-container grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
@@ -113,7 +142,7 @@ export default function Courses() {
             {[
               "Share class, course and weak subjects",
               "Discuss current performance and school or college goals",
-              "Choose institute classes, special support or home tuition",
+              "Choose the right course, stream or CUET support",
               "Start with regular tests, notes, PYQs and revision",
             ].map((step, index) => (
               <Reveal key={step} delay={index * 0.05}>

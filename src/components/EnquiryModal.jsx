@@ -7,8 +7,8 @@ import CTAButton from "./CTAButton";
 const fields = [
   { name: "name", label: "Student Name", placeholder: "Enter student name", required: true },
   { name: "phone", label: "Phone Number", placeholder: "Enter phone number", required: true, inputMode: "tel" },
-  { name: "course", label: "Class / Course", placeholder: "Example: Class 10, B.Com, BBA", required: true },
-  { name: "subject", label: "Subject / Stream", placeholder: "Example: Maths, PCM, Commerce" },
+  { name: "course", label: "Class / Course", placeholder: "Example: Class 10, 11th PCM, CUET, B.Com", required: true },
+  { name: "subject", label: "Subject / Stream", placeholder: "Example: Maths, PCMB, Commerce, Accounts" },
   { name: "time", label: "Preferred Contact Time", placeholder: "Example: 12 PM to 2 PM" },
 ];
 

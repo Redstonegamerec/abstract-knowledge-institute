@@ -2,6 +2,7 @@ import { Route, Routes, useLocation } from "react-router-dom";
 import { useEffect } from "react";
 import { EnquiryProvider } from "./components/EnquiryContext";
 import Footer from "./components/Footer";
+import MobileCTA from "./components/MobileCTA";
 import Navbar from "./components/Navbar";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
@@ -39,7 +40,10 @@ export default function App() {
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
-      <Footer />
+      <div className="pb-24 lg:pb-0">
+        <Footer />
+      </div>
+      <MobileCTA />
     </EnquiryProvider>
   );
 }

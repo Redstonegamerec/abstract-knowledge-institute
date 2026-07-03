@@ -12,6 +12,7 @@ import {
 import CourseExplorer from "../components/CourseExplorer";
 import CTAButton from "../components/CTAButton";
 import CTASection from "../components/CTASection";
+import DemoSeatSection from "../components/DemoSeatSection";
 import { useEnquiry } from "../components/EnquiryContext";
 import FacultyCard from "../components/FacultyCard";
 import LearningPathSection from "../components/LearningPathSection";
@@ -20,17 +21,59 @@ import Reveal from "../components/Reveal";
 import SectionHeader from "../components/SectionHeader";
 import SEO from "../components/SEO";
 import TestimonialStrip from "../components/TestimonialStrip";
+import TrustSection from "../components/TrustSection";
 import {
   business,
+  courses,
   facilities,
   faculty,
   homeStats,
   testimonials,
-  trustHighlights,
   whyTrust,
 } from "../data/siteData";
 
 const mapSrc = `https://www.google.com/maps?q=${encodeURIComponent(business.mapQuery)}&output=embed`;
+const heroCourses = ["Classes 1-10", "11-12 PCM", "11-12 PCMB", "Commerce", "CUET", "Graduation"];
+const homeJsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    name: business.name,
+    founder: business.owner,
+    description:
+      "Coaching institute in Geeta Colony for classes 1-10, 11-12 PCM, PCMB, Commerce, CUET and graduation courses.",
+    telephone: business.tel,
+    address: business.address,
+    areaServed: "Geeta Colony, New Delhi",
+    image: "/images/abstract-knowledge-logo.png",
+    sameAs: [business.instagram, business.youtube],
+    aggregateRating: {
+      "@type": "AggregateRating",
+      ratingValue: business.googleRating,
+      bestRating: "5",
+      reviewCount: testimonials.length.toString(),
+    },
+    hasCourse: courses.map((course) => ({
+      "@type": "Course",
+      name: course.title,
+      description: course.description,
+      provider: {
+        "@type": "EducationalOrganization",
+        name: business.name,
+      },
+    })),
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    name: business.name,
+    telephone: business.tel,
+    address: business.address,
+    openingHours: "Mo-Sa 11:00-21:00",
+    paymentAccepted: "Cash, UPI, Online payment",
+    priceRange: "$$",
+  },
+];
 
 export default function Home() {
   const { openEnquiry } = useEnquiry();
@@ -38,22 +81,25 @@ export default function Home() {
   return (
     <>
       <SEO
-        title="Abstract Knowledge Institute Geeta Colony | Premium Coaching with Personal Attention"
-        description="Future-ready coaching in Geeta Colony for classes 1st to 12th, PCM, PCMB, Commerce, BCA, BBA, B.Com and home tuition."
+        title="Abstract Knowledge Institute Geeta Colony | Classes 1-10, PCM, PCMB, Commerce, CUET"
+        description="Abstract Knowledge Institute is a coaching institute in Geeta Colony for classes 1-10, 11-12 PCM/PCMB/Commerce, CUET and graduation courses with personal attention."
         keywords={[
           "Abstract Knowledge Institute Geeta Colony",
           "coaching institute in Geeta Colony",
-          "Maths tuition in Geeta Colony",
-          "classes 1st to 12th coaching",
-          "BCA BBA B.Com tuition",
+          "classes 1 to 10 coaching Geeta Colony",
+          "11th 12th PCM PCMB Commerce coaching",
+          "CUET coaching Geeta Colony",
+          "BCA BBA BCom tuition",
         ]}
+        image="/images/achievement-ceremony.jpeg"
+        jsonLd={homeJsonLd}
       />
 
       <section className="relative overflow-hidden pt-28">
         <div className="absolute inset-0 hero-grid" aria-hidden="true" />
-        <div className="site-container relative grid min-h-[calc(100vh-5rem)] gap-12 pb-16 pt-8 lg:grid-cols-[0.94fr_1.06fr] lg:items-center lg:pb-20 lg:pt-16">
+        <div className="site-container relative grid gap-10 pb-14 pt-8 sm:gap-12 lg:min-h-[calc(100vh-5rem)] lg:grid-cols-[0.94fr_1.06fr] lg:items-center lg:pb-20 lg:pt-16">
           <motion.div
-            initial={{ opacity: 0, y: 28 }}
+            initial={{ opacity: 1, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
           >
@@ -61,14 +107,14 @@ export default function Home() {
               <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
               {business.name}
             </div>
-            <h1 className="text-balance text-5xl font-black leading-[0.98] text-navy sm:text-6xl lg:text-7xl">
-              Smart Learning. Strong Results. Personal Attention.
+            <h1 className="text-balance text-4xl font-black leading-[1.02] text-navy sm:text-6xl sm:leading-[0.98] lg:text-7xl">
+              Abstract Knowledge Institute coaching in Geeta Colony.
             </h1>
             <p className="mt-6 max-w-2xl text-pretty text-lg leading-8 text-steel sm:text-xl">
-              A future-ready learning institute in Geeta Colony for school, senior secondary and graduation students.
+              Premium coaching for classes 1-10, 11-12 PCM, PCMB, Commerce, CUET and graduation courses, led with personal attention by Bhawna Arora.
             </p>
-            <div className="mt-7 flex max-w-2xl flex-wrap gap-2">
-              {trustHighlights.slice(0, 4).map((chip) => (
+            <div className="mt-7 flex max-w-2xl flex-wrap gap-2" aria-label="Courses offered">
+              {heroCourses.map((chip) => (
                 <span
                   key={chip}
                   className="rounded-lg border border-blue-100 bg-white px-3 py-2 text-xs font-black text-navy shadow-soft"
@@ -79,7 +125,14 @@ export default function Home() {
             </div>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <CTAButton onClick={() => openEnquiry()}>Book Free Counselling</CTAButton>
-              <CTAButton href={`tel:${business.tel}`} variant="secondary">
+              <CTAButton
+                href={`https://wa.me/${business.whatsapp}?text=${encodeURIComponent("Hello Abstract Knowledge Institute, I want coaching details for classes/courses.")}`}
+                variant="gold"
+                className="hidden sm:inline-flex"
+              >
+                WhatsApp
+              </CTAButton>
+              <CTAButton href={`tel:${business.tel}`} variant="secondary" className="hidden sm:inline-flex">
                 Call Now
               </CTAButton>
             </div>
@@ -94,8 +147,8 @@ export default function Home() {
           </motion.div>
 
           <motion.div
-            className="relative min-h-[660px] sm:min-h-[620px] lg:min-h-[560px]"
-            initial={{ opacity: 0, scale: 0.98 }}
+            className="relative min-h-[540px] sm:min-h-[620px] lg:min-h-[560px]"
+            initial={{ opacity: 1, scale: 0.99 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.75, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
           >
@@ -104,25 +157,31 @@ export default function Home() {
                 src="/images/achievement-ceremony.jpeg"
                 alt="Abstract Knowledge Institute students with certificates and trophies"
                 className="aspect-[4/3] w-full rounded-lg object-cover"
+                fetchPriority="high"
+                decoding="async"
               />
             </div>
-            <div className="absolute right-0 top-[310px] w-[58%] overflow-hidden rounded-lg border border-blue-100 bg-white p-3 shadow-premium sm:top-[275px] sm:w-[46%]">
+            <div className="absolute right-0 top-[260px] w-[58%] overflow-hidden rounded-lg border border-blue-100 bg-white p-3 shadow-premium sm:top-[275px] sm:w-[46%]">
               <img
                 src="/images/bhawna-arora-founder.jpeg"
                 alt="Bhawna Arora, main teacher at Abstract Knowledge Institute"
                 className="aspect-[4/5] w-full rounded-lg object-cover"
+                loading="lazy"
+                decoding="async"
               />
             </div>
             <div className="absolute right-8 top-0 flex w-32 items-center justify-center rounded-lg border border-blue-100 bg-white p-3 shadow-premium">
-              <img src="/images/abstract-knowledge-logo.png" alt="Abstract Knowledge Institute logo" className="rounded-lg" />
+              <img src="/images/abstract-knowledge-logo.png" alt="Abstract Knowledge Institute logo" className="rounded-lg" width="128" height="128" />
             </div>
-            <div className="absolute bottom-24 left-0 max-w-xs rounded-lg border border-gold/20 bg-white p-5 shadow-premium sm:left-8 lg:bottom-0">
+            <div className="absolute bottom-6 left-0 max-w-xs rounded-lg border border-gold/20 bg-white p-5 shadow-premium sm:bottom-24 sm:left-8 lg:bottom-0">
               <p className="text-xs font-black uppercase tracking-[0.18em] text-gold">Proof point</p>
               <p className="mt-2 text-2xl font-black text-navy">Weekly tests se regular performance tracking</p>
             </div>
           </motion.div>
         </div>
       </section>
+
+      <TrustSection />
 
       <LearningPathSection />
 
@@ -162,11 +221,13 @@ export default function Home() {
           <CourseExplorer
             limit={6}
             featured
-            title="Course panels that work like a counselling preview."
-            text="Tap any panel to open a mini brochure with subjects, best-fit guidance, approach, benefits and WhatsApp enquiry."
+            title="Course cards with complete counselling details."
+            text="Open any course for subjects, best-fit guidance, teaching method, benefits and a WhatsApp enquiry already filled with that course."
           />
         </div>
       </section>
+
+      <DemoSeatSection />
 
       <section className="section-pad">
         <div className="site-container grid gap-10 lg:grid-cols-[0.76fr_1.24fr] lg:items-center">

@@ -1,6 +1,7 @@
 import { AnimatePresence, motion } from "framer-motion";
 import { CheckCircle2, Sparkles, X } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
+import { business } from "../data/siteData";
 import CTAButton from "./CTAButton";
 import { useEnquiry } from "./EnquiryContext";
 import WhatsAppButton from "./WhatsAppButton";
@@ -49,7 +50,7 @@ export default function CourseDetailModal({ course, onClose }) {
     return course.options[activeIndex] || course.options[0];
   }, [course, activeIndex]);
 
-  const selectedSubject = course?.options?.length ? selected?.label : course?.subjects?.[0] || "";
+  const selectedSubject = course?.options?.length ? selected?.label : course?.shortTitle || course?.title || "";
 
   return (
     <AnimatePresence>
@@ -157,7 +158,12 @@ export default function CourseDetailModal({ course, onClose }) {
                   subject: selectedSubject,
                   message: `I want details about ${course.title}${selectedSubject ? ` - ${selectedSubject}` : ""}.`,
                 }}
-              />
+              >
+                WhatsApp Enquiry
+              </WhatsAppButton>
+              <p className="sm:col-span-2 text-center text-xs font-bold leading-5 text-steel">
+                {business.paymentNote} WhatsApp opens with this course already filled.
+              </p>
             </div>
           </motion.div>
         </motion.div>
