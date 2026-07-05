@@ -1,9 +1,12 @@
 import { Route, Routes, useLocation } from "react-router-dom";
 import { useEffect } from "react";
 import { EnquiryProvider } from "./components/EnquiryContext";
+import FloatingWhatsApp from "./components/FloatingWhatsApp";
 import Footer from "./components/Footer";
 import MobileCTA from "./components/MobileCTA";
 import Navbar from "./components/Navbar";
+import ScrollProgress from "./components/ScrollProgress";
+import SmoothScroll from "./components/SmoothScroll";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
 import Courses from "./pages/Courses";
@@ -17,7 +20,12 @@ function ScrollToTop() {
   const { pathname } = useLocation();
 
   useEffect(() => {
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    if (window.lenis) {
+      window.lenis.scrollTo(0, { immediate: true });
+      return;
+    }
+
+    window.scrollTo({ top: 0, behavior: "auto" });
   }, [pathname]);
 
   return null;
@@ -26,6 +34,8 @@ function ScrollToTop() {
 export default function App() {
   return (
     <EnquiryProvider>
+      <SmoothScroll />
+      <ScrollProgress />
       <ScrollToTop />
       <Navbar />
       <main>
@@ -43,6 +53,7 @@ export default function App() {
       <div className="pb-24 lg:pb-0">
         <Footer />
       </div>
+      <FloatingWhatsApp />
       <MobileCTA />
     </EnquiryProvider>
   );

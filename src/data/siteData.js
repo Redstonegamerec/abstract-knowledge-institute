@@ -1,6 +1,7 @@
 export const business = {
   name: "Abstract Knowledge Institute",
   owner: "Bhawna Arora",
+  logo: "/images/compass-logo.png",
   phone: "9654393965",
   phoneDisplay: "96543 93965",
   tel: "+919654393965",
@@ -21,13 +22,10 @@ export const business = {
 };
 
 export const navLinks = [
-  { label: "Home", path: "/" },
-  { label: "About", path: "/about" },
-  { label: "Courses", path: "/courses" },
-  { label: "Results", path: "/results-achievements" },
-  { label: "Faculty", path: "/faculty" },
-  { label: "Facilities", path: "/facilities" },
-  { label: "Contact", path: "/contact" },
+  { label: "Courses", path: "/#courses" },
+  { label: "Why Us", path: "/#method" },
+  { label: "Reviews", path: "/#reviews" },
+  { label: "Location", path: "/#location" },
 ];
 
 export const trustHighlights = [
@@ -352,52 +350,40 @@ export const faculty = [
 
 export const resultGallery = [
   {
-    title: "Award Ceremony",
+    title: "Pahulpreet Kaur Result",
+    tag: "Result proof",
+    image: "/images/result-pahulpreet-kaur.jpeg",
+    alt: "Pahulpreet Kaur marksheet showing strong academic performance",
+  },
+  {
+    title: "Senior Student Award",
     tag: "Achievement photo",
+    image: "/images/award-ceremony-senior.jpeg",
+    alt: "Bhawna Arora presenting a certificate and trophy to a student",
+  },
+  {
+    title: "Junior Student Award",
+    tag: "Achievement photo",
+    image: "/images/award-ceremony-junior.jpeg",
+    alt: "Award ceremony photo at Abstract Knowledge Institute with Bhawna Arora and student",
+  },
+  {
+    title: "Foundation Student Award",
+    tag: "Achievement photo",
+    image: "/images/award-ceremony-foundation.jpeg",
+    alt: "Student holding certificate and trophy with Bhawna Arora at Abstract Knowledge Institute",
+  },
+  {
+    title: "Group Achievement Day",
+    tag: "Community proof",
     image: "/images/achievement-ceremony.jpeg",
     alt: "Abstract Knowledge Institute students holding certificates and trophies at an award ceremony",
   },
   {
-    title: "Student Felicitation",
-    tag: "Celebration photo",
+    title: "Student Celebration",
+    tag: "Result moment",
     image: "/images/student-celebration-1.jpeg",
     alt: "Students of Abstract Knowledge Institute celebrating results near the institute entrance",
-  },
-  {
-    title: "Result Celebration",
-    tag: "Celebration photo",
-    image: "/images/student-celebration-2.jpeg",
-    alt: "Abstract Knowledge Institute students wearing garlands after achievement celebration",
-  },
-  {
-    title: "Student Results Placeholder",
-    tag: "Replace image",
-    image: "",
-    alt: "Placeholder for student result photo",
-  },
-  {
-    title: "Topper Photo Placeholder",
-    tag: "Replace image",
-    image: "",
-    alt: "Placeholder for topper photo",
-  },
-  {
-    title: "Certificate Placeholder",
-    tag: "Replace image",
-    image: "",
-    alt: "Placeholder for certificate photo",
-  },
-  {
-    title: "Achievement Photo Placeholder",
-    tag: "Replace image",
-    image: "",
-    alt: "Placeholder for achievement photo",
-  },
-  {
-    title: "Result Sheet Placeholder",
-    tag: "Replace image",
-    image: "",
-    alt: "Placeholder for student result sheet",
   },
 ];
 

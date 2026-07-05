@@ -10,21 +10,21 @@ export default function MobileCTA() {
   });
 
   return (
-    <div className="fixed inset-x-3 bottom-3 z-40 rounded-lg border border-blue-100 bg-white/94 p-2 shadow-premium backdrop-blur-xl lg:hidden">
+    <div className="fixed inset-x-3 bottom-3 z-40 rounded-2xl border border-line bg-cloud/95 p-2 shadow-premium backdrop-blur-xl lg:hidden">
       <div className="grid grid-cols-3 gap-2">
         <a
           href={`tel:${business.tel}`}
-          className="flex h-14 flex-col items-center justify-center gap-1 rounded-lg border border-blue-100 bg-pearl text-xs font-black text-navy"
+          className="flex h-14 flex-col items-center justify-center gap-1 rounded-xl border border-line bg-surface text-xs font-extrabold text-ink"
           aria-label={`Call ${business.name}`}
         >
-          <Phone className="h-4 w-4 text-electric" aria-hidden="true" />
+          <Phone className="h-4 w-4 text-gold" aria-hidden="true" />
           Call
         </a>
         <a
           href={whatsappUrl}
           target="_blank"
           rel="noreferrer"
-          className="flex h-14 flex-col items-center justify-center gap-1 rounded-lg bg-mint text-xs font-black text-white shadow-soft"
+          className="flex h-14 flex-col items-center justify-center gap-1 rounded-xl bg-mint text-xs font-extrabold text-white shadow-soft"
           aria-label={`WhatsApp ${business.name}`}
         >
           <MessageCircle className="h-4 w-4" aria-hidden="true" />
@@ -33,7 +33,7 @@ export default function MobileCTA() {
         <button
           type="button"
           onClick={() => openEnquiry()}
-          className="flex h-14 flex-col items-center justify-center gap-1 rounded-lg bg-electric text-xs font-black text-white shadow-glow"
+          className="flex h-14 flex-col items-center justify-center gap-1 rounded-xl bg-ink text-xs font-extrabold text-white shadow-soft"
           aria-label="Book free counselling"
         >
           <CalendarCheck className="h-4 w-4" aria-hidden="true" />

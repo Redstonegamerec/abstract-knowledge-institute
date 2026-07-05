@@ -3,7 +3,7 @@ import { emptyEnquiry, openWhatsApp } from "../utils/whatsapp";
 import CTAButton from "./CTAButton";
 
 const inputClass =
-  "h-12 rounded-lg border border-blue-100 bg-pearl px-4 text-sm font-semibold text-navy outline-none transition placeholder:text-steel/70 focus:border-electric/70 focus:bg-white focus:ring-4 focus:ring-electric/10";
+  "h-12 rounded-2xl border border-line bg-pearl px-4 text-sm font-semibold text-ink outline-none transition placeholder:text-muted/70 focus:border-gold/70 focus:bg-surface focus:ring-4 focus:ring-gold/10";
 
 export default function ContactForm() {
   const [form, setForm] = useState(emptyEnquiry);
@@ -18,8 +18,8 @@ export default function ContactForm() {
   };
 
   return (
-    <form onSubmit={submitForm} className="grid gap-4 rounded-lg border border-blue-100 bg-white p-5 shadow-premium sm:grid-cols-2 sm:p-6">
-      <label className="grid gap-2 text-sm font-black text-navy">
+    <form onSubmit={submitForm} className="grid gap-4 rounded-[28px] border border-line bg-cloud p-5 shadow-premium sm:grid-cols-2 sm:p-6">
+      <label className="grid gap-2 text-sm font-extrabold text-ink">
         Student Name
         <input
           required
@@ -29,7 +29,7 @@ export default function ContactForm() {
           className={inputClass}
         />
       </label>
-      <label className="grid gap-2 text-sm font-black text-navy">
+      <label className="grid gap-2 text-sm font-extrabold text-ink">
         Phone Number
         <input
           required
@@ -40,17 +40,17 @@ export default function ContactForm() {
           className={inputClass}
         />
       </label>
-      <label className="grid gap-2 text-sm font-black text-navy">
+      <label className="grid gap-2 text-sm font-extrabold text-ink">
         Class / Course
         <input
           required
           value={form.course}
           onChange={(event) => updateField("course", event.target.value)}
-          placeholder="Example: Class 12"
+          placeholder="Example: Class 10, 11th PCM, CUET"
           className={inputClass}
         />
       </label>
-      <label className="grid gap-2 text-sm font-black text-navy">
+      <label className="grid gap-2 text-sm font-extrabold text-ink">
         Subject / Stream
         <input
           value={form.subject}
@@ -59,7 +59,7 @@ export default function ContactForm() {
           className={inputClass}
         />
       </label>
-      <label className="grid gap-2 text-sm font-black text-navy">
+      <label className="grid gap-2 text-sm font-extrabold text-ink">
         Preferred Contact Time
         <input
           value={form.time}
@@ -68,14 +68,14 @@ export default function ContactForm() {
           className={inputClass}
         />
       </label>
-      <label className="grid gap-2 text-sm font-black text-navy sm:col-span-2">
+      <label className="grid gap-2 text-sm font-extrabold text-ink sm:col-span-2">
         Message
         <textarea
           value={form.message}
           onChange={(event) => updateField("message", event.target.value)}
           placeholder="Tell us what kind of support you need"
           rows="4"
-          className="resize-none rounded-lg border border-blue-100 bg-pearl px-4 py-3 text-sm font-semibold text-navy outline-none transition placeholder:text-steel/70 focus:border-electric/70 focus:bg-white focus:ring-4 focus:ring-electric/10"
+          className="resize-none rounded-2xl border border-line bg-pearl px-4 py-3 text-sm font-semibold text-ink outline-none transition placeholder:text-muted/70 focus:border-gold/70 focus:bg-surface focus:ring-4 focus:ring-gold/10"
         />
       </label>
       <div className="sm:col-span-2">

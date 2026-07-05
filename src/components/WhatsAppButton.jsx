@@ -13,7 +13,7 @@ export default function WhatsAppButton({
       target="_blank"
       rel="noreferrer"
       className={[
-        "inline-flex h-12 items-center justify-center gap-2 rounded-lg border border-mint/30 bg-mint px-5 text-sm font-black text-white shadow-soft transition duration-300 hover:-translate-y-0.5 hover:bg-[#10835f]",
+        "inline-flex h-12 items-center justify-center gap-2 rounded-full border border-mint/25 bg-mint px-5 text-sm font-extrabold text-white shadow-soft transition duration-300 hover:-translate-y-0.5 hover:bg-[#3d6a53]",
         full ? "w-full" : "",
         className,
       ]

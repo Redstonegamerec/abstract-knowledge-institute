@@ -2,13 +2,13 @@ import { ArrowRight } from "lucide-react";
 
 const variantClass = {
   primary:
-    "bg-electric text-white shadow-glow hover:-translate-y-0.5 hover:bg-navy focus-visible:outline-electric",
+    "bg-ink text-white shadow-soft hover:-translate-y-0.5 hover:bg-navy focus-visible:outline-gold",
   secondary:
-    "border border-blue-200 bg-white text-navy shadow-soft hover:-translate-y-0.5 hover:border-electric/50 hover:bg-cloud focus-visible:outline-electric",
+    "border border-line bg-cloud text-ink shadow-soft hover:-translate-y-0.5 hover:border-gold/60 hover:bg-surface focus-visible:outline-gold",
   gold:
-    "bg-gold text-white shadow-gold hover:-translate-y-0.5 hover:bg-[#c58714] focus-visible:outline-gold",
+    "bg-gold text-white shadow-gold hover:-translate-y-0.5 hover:bg-[#9f7538] focus-visible:outline-gold",
   ghost:
-    "text-navy hover:bg-blue-50 focus-visible:outline-electric",
+    "text-ink hover:bg-gold-soft/30 focus-visible:outline-gold",
 };
 
 export default function CTAButton({
@@ -23,7 +23,7 @@ export default function CTAButton({
   ariaLabel,
 }) {
   const classes = [
-    "inline-flex h-12 items-center justify-center gap-2 rounded-lg px-5 text-sm font-black tracking-normal transition duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2",
+    "inline-flex h-12 items-center justify-center gap-2 rounded-full px-5 text-sm font-extrabold tracking-normal transition duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2",
     variantClass[variant],
     full ? "w-full" : "",
     className,
