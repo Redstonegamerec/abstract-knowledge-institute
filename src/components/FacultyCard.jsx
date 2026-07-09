@@ -10,6 +10,8 @@ function initials(name) {
 }
 
 export default function FacultyCard({ teacher }) {
+  const isPortraitCutout = teacher.image?.includes("cutout");
+
   return (
     <article className="group h-full overflow-hidden rounded-lg border border-blue-100 bg-white shadow-soft transition duration-300 hover:-translate-y-1 hover:border-electric/35 hover:shadow-premium">
       <div className="aspect-[4/3] overflow-hidden bg-cloud">
@@ -17,7 +19,10 @@ export default function FacultyCard({ teacher }) {
           <img
             src={teacher.image}
             alt={`${teacher.name}, ${teacher.role} at Abstract Knowledge Institute`}
-            className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+            className={[
+              "h-full w-full transition duration-500 group-hover:scale-105",
+              isPortraitCutout ? "object-contain object-bottom p-3" : "object-cover",
+            ].join(" ")}
           />
         ) : (
           <div className="flex h-full flex-col items-center justify-center gap-3 bg-precision-grid bg-[length:34px_34px] text-center">

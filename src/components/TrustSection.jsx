@@ -62,7 +62,7 @@ export default function TrustSection() {
             <img
               src="/images/bhawna-arora-founder-cutout.png"
               alt="Bhawna Arora, founder and teacher at Abstract Knowledge Institute"
-              className="aspect-[4/5] w-full rounded-lg object-cover md:h-56"
+              className="aspect-[4/5] w-full rounded-lg bg-white object-contain object-bottom p-2 md:h-56"
               loading="lazy"
               decoding="async"
             />

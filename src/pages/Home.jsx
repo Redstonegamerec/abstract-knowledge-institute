@@ -377,7 +377,7 @@ export default function Home() {
                 <img
                   src="/images/bhawna-arora-founder-cutout.png"
                   alt="Bhawna Arora, founder and teacher at Abstract Knowledge Institute"
-                  className="aspect-[4/5] rounded-[24px] object-cover"
+                  className="aspect-[4/5] w-full rounded-[24px] bg-gradient-to-br from-white via-pearl to-cloud object-contain object-bottom px-5 pt-5"
                   loading="lazy"
                   decoding="async"
                 />

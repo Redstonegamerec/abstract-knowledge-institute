@@ -5,6 +5,7 @@ import { useEnquiry } from "./EnquiryContext";
 
 export default function PageHero({ eyebrow, title, text, image, alt, children }) {
   const { openEnquiry } = useEnquiry();
+  const isPortraitCutout = image?.includes("cutout");
 
   return (
     <section className="relative overflow-hidden pt-28 sm:pt-32">
@@ -35,9 +36,21 @@ export default function PageHero({ eyebrow, title, text, image, alt, children })
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.75, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
         >
-          <div className="relative aspect-[4/3] overflow-hidden rounded-lg bg-cloud">
+          <div
+            className={[
+              "relative aspect-[4/3] overflow-hidden rounded-lg",
+              isPortraitCutout ? "bg-gradient-to-br from-white via-pearl to-cloud" : "bg-cloud",
+            ].join(" ")}
+          >
             {image ? (
-              <img src={image} alt={alt} className="h-full w-full object-cover" />
+              <img
+                src={image}
+                alt={alt}
+                className={[
+                  "h-full w-full",
+                  isPortraitCutout ? "object-contain object-bottom px-5 pt-5" : "object-cover",
+                ].join(" ")}
+              />
             ) : (
               <div className="flex h-full items-center justify-center bg-precision-grid bg-[length:36px_36px] text-center text-sm font-black uppercase tracking-[0.22em] text-steel">
                 Replace with page photo
