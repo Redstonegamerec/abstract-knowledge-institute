@@ -52,7 +52,7 @@ export default function ResultsAchievements() {
         eyebrow="Results & achievements"
         title="A gallery for marks, memories and hard-earned confidence."
         text="The page is ready for student results, toppers, award ceremonies, certificates and future achievement photos."
-        image="/images/achievement-ceremony.jpeg"
+        image="/images/award-ceremony-2026-01.jpeg"
         alt="Students holding awards and certificates at Abstract Knowledge Institute"
       />
 

@@ -8,7 +8,7 @@ function spanClass(index) {
 }
 
 function aspectClass(index) {
-  if (index === 0) return "aspect-[16/9]";
+  if (index === 0 || index === 1) return "aspect-[16/9]";
   if (index === 3 || index === 6) return "aspect-[4/5] lg:h-full lg:aspect-auto";
   return "aspect-[4/3]";
 }
@@ -28,7 +28,10 @@ export default function ResultGallery({ limit }) {
               <img
                 src={item.image}
                 alt={item.alt}
-                className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                className={[
+                  "h-full w-full transition duration-500 group-hover:scale-105",
+                  item.tag.toLowerCase().includes("result") ? "object-contain p-3" : "object-cover",
+                ].join(" ")}
                 loading="lazy"
                 decoding="async"
               />

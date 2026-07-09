@@ -60,7 +60,7 @@ export default function TrustSection() {
         <Reveal delay={0.08}>
           <div className="mt-4 grid gap-4 rounded-lg border border-blue-100 bg-pearl p-4 shadow-soft md:grid-cols-[180px_1fr] md:items-center">
             <img
-              src="/images/bhawna-arora-founder.jpeg"
+              src="/images/bhawna-arora-founder-cutout.png"
               alt="Bhawna Arora, founder and teacher at Abstract Knowledge Institute"
               className="aspect-[4/5] w-full rounded-lg object-cover md:h-56"
               loading="lazy"

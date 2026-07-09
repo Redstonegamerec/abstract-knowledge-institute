@@ -13,11 +13,11 @@ export default function SmoothScroll() {
     }
 
     const lenis = new Lenis({
-      duration: 1.05,
+      duration: 1.18,
       easing: easeOutExpo,
       smoothWheel: true,
-      wheelMultiplier: 0.85,
-      touchMultiplier: 1.15,
+      wheelMultiplier: 0.78,
+      touchMultiplier: 1.08,
       infinite: false,
     });
 
@@ -45,7 +45,7 @@ export default function SmoothScroll() {
       event.preventDefault();
       lenis.scrollTo(target, {
         offset: -88,
-        duration: 1.1,
+        duration: 1.2,
       });
       window.history.pushState(null, "", url.hash);
     };

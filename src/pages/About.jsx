@@ -51,7 +51,7 @@ export default function About() {
         eyebrow="About the institute"
         title="A future-ready coaching space built on trust and clarity."
         text="Abstract Knowledge Institute helps students build strong fundamentals, steady discipline and exam confidence through patient teaching and regular evaluation."
-        image="/images/bhawna-arora-founder.jpeg"
+        image="/images/bhawna-arora-founder-cutout.png"
         alt="Bhawna Arora, founder and main teacher at Abstract Knowledge Institute"
       />
 

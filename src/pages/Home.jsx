@@ -245,9 +245,9 @@ export default function Home() {
 
             <div className="absolute bottom-6 right-0 w-[70%] rounded-[28px] border border-line bg-cloud p-4 shadow-premium sm:w-[58%]">
               <img
-                src="/images/result-pahulpreet-kaur.jpeg"
-                alt="Academic result proof from Abstract Knowledge Institute"
-                className="aspect-[16/9] rounded-[20px] object-cover"
+                src="/images/result-board-proof-2026-01.jpeg"
+                alt="Class 10 board result proof from Abstract Knowledge Institute"
+                className="aspect-[16/9] rounded-[20px] bg-white object-contain p-2"
                 loading="eager"
                 decoding="async"
               />
@@ -375,7 +375,7 @@ export default function Home() {
                 transition={{ duration: 0.85, ease: [0.22, 1, 0.36, 1] }}
               >
                 <img
-                  src="/images/bhawna-arora-founder.jpeg"
+                  src="/images/bhawna-arora-founder-cutout.png"
                   alt="Bhawna Arora, founder and teacher at Abstract Knowledge Institute"
                   className="aspect-[4/5] rounded-[24px] object-cover"
                   loading="lazy"

@@ -29,7 +29,7 @@ export default function Faculty() {
         eyebrow="Faculty"
         title="Teachers who explain clearly and make doubts easy to ask."
         text="The faculty section is ready for real teacher photos and experience details, with Bhawna Arora featured as the main teacher for Maths."
-        image="/images/bhawna-arora-founder.jpeg"
+        image="/images/bhawna-arora-founder-cutout.png"
         alt="Bhawna Arora from Abstract Knowledge Institute"
       />
 

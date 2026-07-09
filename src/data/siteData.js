@@ -307,7 +307,7 @@ export const faculty = [
   {
     name: "Bhawna Arora",
     role: "Main Teacher / Maths",
-    image: "/images/bhawna-arora-founder.jpeg",
+    image: "/images/bhawna-arora-founder-cutout.png",
     experience: "Experience: to be updated",
     text: "Known for calm explanation, conceptual clarity and patient doubt support for school and senior secondary students.",
   },
@@ -350,28 +350,28 @@ export const faculty = [
 
 export const resultGallery = [
   {
-    title: "Pahulpreet Kaur Result",
-    tag: "Result proof",
-    image: "/images/result-pahulpreet-kaur.jpeg",
-    alt: "Pahulpreet Kaur marksheet showing strong academic performance",
+    title: "Class 10 Board Result",
+    tag: "2026 result proof",
+    image: "/images/result-board-proof-2026-01.jpeg",
+    alt: "Class 10 marks table showing strong academic performance",
   },
   {
-    title: "Senior Student Award",
-    tag: "Achievement photo",
-    image: "/images/award-ceremony-senior.jpeg",
-    alt: "Bhawna Arora presenting a certificate and trophy to a student",
+    title: "Board Result Proof",
+    tag: "2026 result proof",
+    image: "/images/result-board-proof-2026-02.jpeg",
+    alt: "Class 10 result table showing high marks",
   },
   {
-    title: "Junior Student Award",
+    title: "Award Ceremony Moment",
     tag: "Achievement photo",
-    image: "/images/award-ceremony-junior.jpeg",
-    alt: "Award ceremony photo at Abstract Knowledge Institute with Bhawna Arora and student",
+    image: "/images/award-ceremony-2026-01.jpeg",
+    alt: "Student receiving a certificate and trophy with Bhawna Arora at Abstract Knowledge Institute",
   },
   {
-    title: "Foundation Student Award",
+    title: "Certificate & Trophy Moment",
     tag: "Achievement photo",
-    image: "/images/award-ceremony-foundation.jpeg",
-    alt: "Student holding certificate and trophy with Bhawna Arora at Abstract Knowledge Institute",
+    image: "/images/award-ceremony-2026-02.jpeg",
+    alt: "Student receiving a certificate and trophy with Bhawna Arora at Abstract Knowledge Institute",
   },
   {
     title: "Group Achievement Day",
